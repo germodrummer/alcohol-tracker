@@ -197,7 +197,7 @@ function DayCell({ date, inMonth, today, value, onToggle, onOpenNote }) {
           onChange={() => onToggle(date)}
           aria-label={`Marcar consumo el ${date.toLocaleDateString("es-CL")}`}
         />
-        <span className="text-xs">Consumió</span>
+        <span className="text-xs">Sí</span>
       </label>
     </div>
   );
